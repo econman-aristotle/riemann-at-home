@@ -1,0 +1,26 @@
+{
+  "format": "rah/build/1",
+  "tool": "riemann-at-home 1.4.0",
+  "archive_sha256": "9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "build_folder": "/opt/riemann-at-home/lean",
+  "build_id": "a33a10d36ec56c53",
+  "machine": {
+    "os": "Linux 6.18.58.1-microsoft-standard-WSL2",
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen Threadripper 3970X 32-Core Processor",
+    "cores": 64
+  },
+  "started": "2026-11-30T14:12:41Z",
+  "recorded": "2026-11-30T14:23:02Z",
+  "busy_seconds": 621,
+  "modules_compiled": 894,
+  "bitmap_b64": "H4sIAAAAAAACA+1cy27UMBT1I80YFLWRugmbKkJlP0gsWLAwDyG+AgWxYdkNEjtuJVT1E/iciAWrfgSf0E8gyUwy9sSOnVdnpnOP2mYm8eP6Pu1rp4TMAqDVRZA5cb/qqrhkRX/Z6uaS8PLypviNrxebwlFS/AkrwmBRfDg6BARhgzzu4S9RA/ZBB+BR8DE+BkeZOp5nSRluMv1m5NN7VYiOHkRiHIsej9kj8JKJs4R4rX4bHvjz6YjOx/LX7rADl5JR8m+qqBHxbq4YDYn5GZCPCmaDSXdpgRjeOiO70TDVZVz2Kr3FFIWKH9bA9Icqs3wd/E4VVqqEBV5+S/rwD0bJ98r6nDcc7+qhjwbAids8c1314nqlxKfyKze0lp5cXyEYpsmixU/WjmJRnxa5n7ee2J6v2iJhJkXYJjU3qXbFy8gsVqDWdfBHLVJF5c3MvDLexRJtMuVLyP6Czdr6JvkwI964ImPAlqQr4wLOSaWcQX08Yhr4V4s921mNNV/U5NnrhZGNPaMNIx+uptDTE8yYZ8s8xR/0WQByxwKseX7mJe58goWn1TxEwQJZ9RGGg9utiE1TW8y8MN792x0ZhNliQ7fyeeR7vg5dKodND70NqB7N8tlmld2IJb4/64j+3LqigPG2GtWPu32EK8iklsV+Ezmr5vm4mMrJg2M5nyfingqceNRl3iYvhfKsuN5o+umRm+nPhHy3s6mRuY0tRvJRa+8Z0EcesHDUkjN2jkAgjhbMKxUAagi66pycBdCedjDk86ED6C57nyWAD5u3AurCdFP3CbAXe79hiIJFIBAIBAKBQCAQUwDTJwgEwguA7gKxv0jtj6Ty+S0R8lN5qzpJLwi7rBJ91eGFYN0OIynNLj8EQAgHGfB3WrgsSslYyHW+trwn0rLaC7Z5TxBGnX+U3wTQ779emZ49xA5sjNo0nEcrZTutfWaDU63QWowptelpCdpoUbKqrjpg3qpR6XDefFonxO9MNL7nzTEt0V/JDJl2tuEHox4mqY6R1G+/Ej8TXh87C0ZNYs201SdVsuZ1gXJ/yjWOUKFGOWOYa4WM/iDvPT+P9JBc9m5uhFvqrMaUkDDk2gC0AWV21j7v6323irU2NKL73zRsFaOqoml7hBc15wzUwRdljKosUgOp/TaMAvPpUUbOt9QZFg5hypaouijJZ3JgUUtR4gn3mkTXZn5ngAGthOy5XF1z8lapfd5JxuZwJyXDFEP3HDCYZYnFGBtmwUu7RXfzOhaqY59iGu+yd9ot5djT2+dnorS8nPyMHZ70GHBCyGdm9CC7nfQIg7M0CpXWNgapUdVnEO1gVgVtmmLdTfh1L8d5hZmQdUoV6jKFT7o+I7fDj+iw8ueJ13FjIAhkCgKBOABEyAIE4jCBGV4E4vDwlEzw/7Rgs7KlrlxQPEeypccrH3viqCbbdZOHHzqoj4b9B5Za8J6LVQAA",
+  "olean_digest": "c79d7bf5a5b18c380feff8359419069ae138130830545881199fac476ffcaee7",
+  "whole_proof": false,
+  "axioms": null,
+  "final": false,
+  "display_name": "Francois Beaune",
+  "build_engine": "graph"
+}
